@@ -1,0 +1,99 @@
+.donasi-list-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.donasi-list-container h1 {
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #2e7d32;
+}
+
+.empty-text {
+  font-size: 16px;
+  color: #666;
+  font-style: italic;
+}
+
+.donasi-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.donasi-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.donasi-info {
+  text-align: left;
+}
+
+.donasi-info p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.donasi-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+border: none;
+padding: 8px 14px;
+border-radius: 8px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.btn.edit {
+background: #ff9800;
+color: white;
+}
+
+.btn.edit:hover {
+background: #e68900;
+}
+
+.btn.delete {
+background: #f44336;
+color: white;
+}
+
+.btn.delete:hover {
+background: #c62828;
+}
+
+.btn.send {
+background: #2196f3;
+color: white;
+}
+
+.btn.send:hover {
+background: #1565c0;
+}
+
+.back-link {
+margin-top: 20px;
+}
+
+.back-link a {
+color: #388e3c;
+text-decoration: none;
+font-weight: bold;
+}
+
+.back-link a:hover {
+text-decoration: underline;
+}

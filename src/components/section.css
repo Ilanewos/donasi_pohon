@@ -1,0 +1,10 @@
+.section {
+  padding: 60px;
+  text-align: center;
+  background: #f4f4f4;
+  margin: 20px 0;
+  border-radius: 12px;
+}
+.section:nth-child(even) {
+  background: #e8ffe8;
+}
